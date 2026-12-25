@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Towers of Hanoi</title>
+        <link rel="stylesheet" href="hanoi.css">
+    </head>
+
+    <body>
+        <h1>Towers of Hanoi</h1>
+
+        <main>
+            <section class="towers_section">
+                    <p id ="move_counter">Moves: 0</p>
+                    <div class="tower" id="tower1" onclick="onTowerClick(this)">
+                    <div class="tower_struct"></div>
+                    <div class="piece" id="large_piece"></div>
+                    <div class="piece" id="medium_piece"></div>
+                    <div class="piece" id="small_piece"></div>
+
+
+
+                </div>              
+                
+                <div class="tower" id="tower2" onclick="onTowerClick(this)">
+                    <div class="tower_struct"></div>
+                    <!-- <div class="piece"></div> -->
+
+                </div>
+
+                <div class="tower" id="tower3" onclick="onTowerClick(this)">
+                    <div class="tower_struct" ></div>
+                    <!-- <div class="piece"></div> -->
+                </div>                            
+            </section>
+        </main>
+
+        <script src="hanoi.js"></script>
+
+    </body>
+</html>
