@@ -13,6 +13,7 @@
         <main>
             <section class="towers_section">
                     <p id ="move_counter">Moves: 0</p>
+                    <button class="resetButton" id="resetButton" onclick="resetTowers()">Reset</button>
                     <div class="tower" id="tower1" onclick="onTowerClick(this)">
                     <div class="tower_struct"></div>
                     <div class="piece" id="large_piece"></div>
@@ -32,7 +33,14 @@
                 <div class="tower" id="tower3" onclick="onTowerClick(this)">
                     <div class="tower_struct" ></div>
                     <!-- <div class="piece"></div> -->
-                </div>                            
+                </div>
+                
+                <div id="successDiv">
+                    <h3>Well Done!</h3>
+                    <p id="successMessage">You completed the Towers of Hanoi in n Moves</p>
+                    <button class="resetButton" id="resetButtonSuccess" onclick="resetTowers()">Reset</button>
+
+                </div>
             </section>
         </main>
 
